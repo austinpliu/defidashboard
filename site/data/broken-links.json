@@ -1,12 +1,20 @@
 {
- "checkedAt": "2026-11-30T08:58:40.854Z",
+ "checkedAt": "2026-12-01T02:57:49.281Z",
  "links": [
+  {
+   "url": "https://defillama.com/yields/pool/51d2f8d4-1fb5-4f6b-938b-e9cd17ca1ceb",
+   "status": 404
+  },
   {
    "url": "https://defillama.com/yields/pool/54600482-cfb9-4dd9-a73b-342cffd4644a",
    "status": 404
   },
   {
    "url": "https://defillama.com/yields/pool/ccc467d1-bdf5-4062-81cd-7aed7dd9050b",
+   "status": 404
+  },
+  {
+   "url": "https://github.com/DefiLlama/dimension-adapters/blob/master/aave.ts",
    "status": 404
   },
   {
