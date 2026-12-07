@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-06T20:51:36.091Z",
-  "durationSec": 416,
+  "generatedAt": "2026-12-07T08:46:11.948Z",
+  "durationSec": 417,
   "run": {
-    "id": "47699507808",
-    "url": "https://github.com/austinpliu/defidashboard/actions/runs/47699507808",
+    "id": "47782326892",
+    "url": "https://github.com/austinpliu/defidashboard/actions/runs/47782326892",
     "trigger": "schedule"
   },
   "counts": {
     "requests": 144,
-    "failed": 4,
+    "failed": 6,
     "protocols": 10,
     "tokens": 10,
-    "catalysts": 112,
+    "catalysts": 108,
     "coins": 450,
     "predictionMarkets": 25
   },
   "problems": [
     {
       "severity": "info",
-      "message": "Category TVL: DefiLlama's free protocol list doesn't mark double-counted or liquid-staking TVL per protocol, so whole categories are left out by rule; the rest adds up to 132.88% of the headline TVL, so category shares are of that total (explained on the Overview)"
+      "message": "Category TVL: DefiLlama's free protocol list doesn't mark double-counted or liquid-staking TVL per protocol, so whole categories are left out by rule; the rest adds up to 132.74% of the headline TVL, so category shares are of that total (explained on the Overview)"
     },
     {
       "severity": "info",
@@ -33,45 +33,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:40.330Z",
-      "ms": 102,
-      "bytes": 596843,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama protocol list",
-      "method": "GET",
-      "url": "https://api.llama.fi/protocols",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:40.294Z",
-      "ms": 278,
-      "bytes": 9805714,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama yield pools",
-      "method": "GET",
-      "url": "https://yields.llama.fi/pools",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:40.331Z",
-      "ms": 446,
-      "bytes": 10598713,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama chain TVL",
-      "method": "GET",
-      "url": "https://api.llama.fi/v2/chains",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:40.720Z",
-      "ms": 122,
-      "bytes": 58373,
+      "fetchedAt": "2026-12-07T08:39:15.349Z",
+      "ms": 171,
+      "bytes": 597627,
       "attempts": 1
     },
     {
@@ -81,9 +45,45 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:40.723Z",
-      "ms": 122,
-      "bytes": 1387281,
+      "fetchedAt": "2026-12-07T08:39:15.587Z",
+      "ms": 46,
+      "bytes": 1388951,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama chain TVL",
+      "method": "GET",
+      "url": "https://api.llama.fi/v2/chains",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:15.584Z",
+      "ms": 64,
+      "bytes": 58364,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama yield pools",
+      "method": "GET",
+      "url": "https://yields.llama.fi/pools",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:15.351Z",
+      "ms": 361,
+      "bytes": 10593578,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama protocol list",
+      "method": "GET",
+      "url": "https://api.llama.fi/protocols",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:15.284Z",
+      "ms": 556,
+      "bytes": 9804338,
       "attempts": 1
     },
     {
@@ -93,45 +93,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:40.894Z",
-      "ms": 18,
-      "bytes": 124717,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama revenue overview",
-      "method": "GET",
-      "url": "https://api.llama.fi/overview/fees?excludeTotalDataChartBreakdown=true&dataType=dailyRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:41.494Z",
-      "ms": 2455,
-      "bytes": 6076314,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama hacks (may be Pro-only)",
-      "method": "GET",
-      "url": "https://api.llama.fi/hacks",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:44.004Z",
-      "ms": 28,
-      "bytes": 823287,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama DEX volume overview",
-      "method": "GET",
-      "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChartBreakdown=true",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:41.794Z",
-      "ms": 2316,
-      "bytes": 2796798,
+      "fetchedAt": "2026-12-07T08:39:15.943Z",
+      "ms": 31,
+      "bytes": 124755,
       "attempts": 1
     },
     {
@@ -141,9 +105,45 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:41.195Z",
-      "ms": 3009,
-      "bytes": 6570619,
+      "fetchedAt": "2026-12-07T08:39:16.184Z",
+      "ms": 2384,
+      "bytes": 6588814,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama hacks (may be Pro-only)",
+      "method": "GET",
+      "url": "https://api.llama.fi/hacks",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:18.625Z",
+      "ms": 36,
+      "bytes": 823949,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama DEX volume overview",
+      "method": "GET",
+      "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChartBreakdown=true",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:16.784Z",
+      "ms": 1929,
+      "bytes": 2801704,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama revenue overview",
+      "method": "GET",
+      "url": "https://api.llama.fi/overview/fees?excludeTotalDataChartBreakdown=true&dataType=dailyRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:16.484Z",
+      "ms": 2301,
+      "bytes": 6094628,
       "attempts": 1
     },
     {
@@ -153,8 +153,8 @@
       "status": 402,
       "ok": false,
       "error": "HTTP 402: Upgrade to the paid API plan at https://defillama.com/subscription",
-      "fetchedAt": "2026-12-06T20:44:44.303Z",
-      "ms": 9,
+      "fetchedAt": "2026-12-07T08:39:18.925Z",
+      "ms": 14,
       "bytes": 66,
       "attempts": 1
     },
@@ -165,8 +165,8 @@
       "status": 402,
       "ok": false,
       "error": "HTTP 402: Upgrade to the paid API plan at https://defillama.com/subscription",
-      "fetchedAt": "2026-12-06T20:44:44.604Z",
-      "ms": 7,
+      "fetchedAt": "2026-12-07T08:39:19.225Z",
+      "ms": 15,
       "bytes": 66,
       "attempts": 1
     },
@@ -177,9 +177,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:44.904Z",
-      "ms": 28,
-      "bytes": 186143,
+      "fetchedAt": "2026-12-07T08:39:19.525Z",
+      "ms": 852,
+      "bytes": 186216,
       "attempts": 1
     },
     {
@@ -189,9 +189,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:45.204Z",
-      "ms": 22,
-      "bytes": 124029,
+      "fetchedAt": "2026-12-07T08:39:20.380Z",
+      "ms": 25,
+      "bytes": 124067,
       "attempts": 1
     },
     {
@@ -201,9 +201,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:45.504Z",
-      "ms": 21,
-      "bytes": 76946,
+      "fetchedAt": "2026-12-07T08:39:20.681Z",
+      "ms": 202,
+      "bytes": 76983,
       "attempts": 1
     },
     {
@@ -213,9 +213,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:45.804Z",
-      "ms": 20,
-      "bytes": 89706,
+      "fetchedAt": "2026-12-07T08:39:20.980Z",
+      "ms": 23,
+      "bytes": 89743,
       "attempts": 1
     },
     {
@@ -225,9 +225,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:46.104Z",
-      "ms": 20,
-      "bytes": 61216,
+      "fetchedAt": "2026-12-07T08:39:21.280Z",
+      "ms": 22,
+      "bytes": 61253,
       "attempts": 1
     },
     {
@@ -237,9 +237,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:46.404Z",
-      "ms": 22,
-      "bytes": 82667,
+      "fetchedAt": "2026-12-07T08:39:21.580Z",
+      "ms": 26,
+      "bytes": 82704,
       "attempts": 1
     },
     {
@@ -249,9 +249,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:46.704Z",
-      "ms": 12,
-      "bytes": 28525,
+      "fetchedAt": "2026-12-07T08:39:21.881Z",
+      "ms": 27,
+      "bytes": 28562,
       "attempts": 1
     },
     {
@@ -261,9 +261,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:46.735Z",
-      "ms": 77,
-      "bytes": 427025,
+      "fetchedAt": "2026-12-07T08:39:21.923Z",
+      "ms": 60,
+      "bytes": 427186,
       "attempts": 1
     },
     {
@@ -273,9 +273,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:47.035Z",
-      "ms": 35,
-      "bytes": 361297,
+      "fetchedAt": "2026-12-07T08:39:22.222Z",
+      "ms": 27,
+      "bytes": 361456,
       "attempts": 1
     },
     {
@@ -285,9 +285,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:47.336Z",
-      "ms": 25,
-      "bytes": 126603,
+      "fetchedAt": "2026-12-07T08:39:22.523Z",
+      "ms": 862,
+      "bytes": 126756,
       "attempts": 1
     },
     {
@@ -297,9 +297,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:47.635Z",
-      "ms": 52,
-      "bytes": 91565,
+      "fetchedAt": "2026-12-07T08:39:22.824Z",
+      "ms": 870,
+      "bytes": 91679,
       "attempts": 1
     },
     {
@@ -309,21 +309,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:47.936Z",
-      "ms": 29,
-      "bytes": 290481,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama protocol maple",
-      "method": "GET",
-      "url": "https://api.llama.fi/protocol/maple",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:48.087Z",
-      "ms": 33,
-      "bytes": 2474954,
+      "fetchedAt": "2026-12-07T08:39:23.385Z",
+      "ms": 1003,
+      "bytes": 290636,
       "attempts": 1
     },
     {
@@ -333,33 +321,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:48.387Z",
-      "ms": 22,
-      "bytes": 138240,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama holders revenue maple",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/maple?dataType=dailyHoldersRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:48.987Z",
-      "ms": 38,
-      "bytes": 132107,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama protocol aave",
-      "method": "GET",
-      "url": "https://api.llama.fi/protocol/aave",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:49.287Z",
-      "ms": 136,
-      "bytes": 11233493,
+      "fetchedAt": "2026-12-07T08:39:24.802Z",
+      "ms": 948,
+      "bytes": 138279,
       "attempts": 1
     },
     {
@@ -369,45 +333,33 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:48.686Z",
-      "ms": 948,
-      "bytes": 135339,
+      "fetchedAt": "2026-12-07T08:39:25.101Z",
+      "ms": 942,
+      "bytes": 135374,
       "attempts": 1
     },
     {
-      "label": "DefiLlama fees aave",
+      "label": "DefiLlama protocol maple",
       "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyFees",
+      "url": "https://api.llama.fi/protocol/maple",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:49.631Z",
-      "ms": 45,
-      "bytes": 762977,
+      "fetchedAt": "2026-12-07T08:39:24.502Z",
+      "ms": 1651,
+      "bytes": 2477020,
       "attempts": 1
     },
     {
-      "label": "DefiLlama holders revenue aave",
+      "label": "DefiLlama protocol aave",
       "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyHoldersRevenue",
+      "url": "https://api.llama.fi/protocol/aave",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:50.188Z",
-      "ms": 31,
-      "bytes": 671253,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama fees ondo-finance",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/ondo-finance?dataType=dailyFees",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:50.787Z",
-      "ms": 36,
-      "bytes": 214981,
+      "fetchedAt": "2026-12-07T08:39:26.052Z",
+      "ms": 187,
+      "bytes": 11243019,
       "attempts": 1
     },
     {
@@ -417,9 +369,33 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:49.886Z",
-      "ms": 1281,
-      "bytes": 745301,
+      "fetchedAt": "2026-12-07T08:39:26.652Z",
+      "ms": 29,
+      "bytes": 745997,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama holders revenue maple",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/maple?dataType=dailyHoldersRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:25.751Z",
+      "ms": 968,
+      "bytes": 132148,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama holders revenue aave",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyHoldersRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:26.950Z",
+      "ms": 43,
+      "bytes": 671865,
       "attempts": 1
     },
     {
@@ -429,21 +405,33 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:50.487Z",
-      "ms": 746,
-      "bytes": 823,
+      "fetchedAt": "2026-12-07T08:39:27.251Z",
+      "ms": 49,
+      "bytes": 822,
       "attempts": 1
     },
     {
-      "label": "DefiLlama holders revenue ondo-finance",
+      "label": "DefiLlama fees aave",
       "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/ondo-finance?dataType=dailyHoldersRevenue",
+      "url": "https://api.llama.fi/summary/fees/aave?dataType=dailyFees",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:51.387Z",
-      "ms": 18,
-      "bytes": 178842,
+      "fetchedAt": "2026-12-07T08:39:26.419Z",
+      "ms": 1263,
+      "bytes": 763665,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama fees ondo-finance",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/ondo-finance?dataType=dailyFees",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:27.551Z",
+      "ms": 931,
+      "bytes": 215418,
       "attempts": 1
     },
     {
@@ -453,9 +441,21 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:51.087Z",
-      "ms": 905,
-      "bytes": 196747,
+      "fetchedAt": "2026-12-07T08:39:27.852Z",
+      "ms": 926,
+      "bytes": 197268,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama holders revenue ondo-finance",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/ondo-finance?dataType=dailyHoldersRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:28.151Z",
+      "ms": 926,
+      "bytes": 179277,
       "attempts": 1
     },
     {
@@ -465,8 +465,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:51.688Z",
-      "ms": 725,
+      "fetchedAt": "2026-12-07T08:39:28.485Z",
+      "ms": 762,
       "bytes": 2716,
       "attempts": 1
     },
@@ -477,21 +477,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:51.988Z",
-      "ms": 921,
-      "bytes": 102248,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama child protocol ondo-yield-assets",
-      "method": "GET",
-      "url": "https://api.llama.fi/protocol/ondo-yield-assets",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:52.911Z",
-      "ms": 205,
-      "bytes": 974,
+      "fetchedAt": "2026-12-07T08:39:28.785Z",
+      "ms": 911,
+      "bytes": 102523,
       "attempts": 1
     },
     {
@@ -501,9 +489,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:52.287Z",
-      "ms": 919,
-      "bytes": 100486,
+      "fetchedAt": "2026-12-07T08:39:29.084Z",
+      "ms": 907,
+      "bytes": 100743,
       "attempts": 1
     },
     {
@@ -513,9 +501,21 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:52.587Z",
-      "ms": 786,
-      "bytes": 91992,
+      "fetchedAt": "2026-12-07T08:39:29.385Z",
+      "ms": 755,
+      "bytes": 92240,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama child protocol ondo-yield-assets",
+      "method": "GET",
+      "url": "https://api.llama.fi/protocol/ondo-yield-assets",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:29.698Z",
+      "ms": 756,
+      "bytes": 974,
       "attempts": 1
     },
     {
@@ -525,8 +525,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:53.211Z",
-      "ms": 755,
+      "fetchedAt": "2026-12-07T08:39:29.997Z",
+      "ms": 744,
       "bytes": 1070,
       "attempts": 1
     },
@@ -537,8 +537,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:53.811Z",
-      "ms": 203,
+      "fetchedAt": "2026-12-07T08:39:30.597Z",
+      "ms": 206,
       "bytes": 2342,
       "attempts": 1
     },
@@ -549,21 +549,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:53.511Z",
-      "ms": 754,
+      "fetchedAt": "2026-12-07T08:39:30.298Z",
+      "ms": 735,
       "bytes": 1069,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama fees sky",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/sky?dataType=dailyFees",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:54.710Z",
-      "ms": 26,
-      "bytes": 189353,
       "attempts": 1
     },
     {
@@ -573,21 +561,21 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:54.111Z",
-      "ms": 728,
+      "fetchedAt": "2026-12-07T08:39:30.899Z",
+      "ms": 748,
       "bytes": 1128,
       "attempts": 1
     },
     {
-      "label": "DefiLlama revenue sky",
+      "label": "DefiLlama fees sky",
       "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue",
+      "url": "https://api.llama.fi/summary/fees/sky?dataType=dailyFees",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:55.011Z",
-      "ms": 27,
-      "bytes": 187230,
+      "fetchedAt": "2026-12-07T08:39:31.498Z",
+      "ms": 1073,
+      "bytes": 189435,
       "attempts": 1
     },
     {
@@ -597,9 +585,21 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:55.311Z",
-      "ms": 28,
-      "bytes": 170341,
+      "fetchedAt": "2026-12-07T08:39:32.572Z",
+      "ms": 22,
+      "bytes": 170423,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama revenue sky",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:31.798Z",
+      "ms": 1084,
+      "bytes": 187313,
       "attempts": 1
     },
     {
@@ -609,33 +609,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:55.611Z",
-      "ms": 56,
-      "bytes": 648224,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama revenue hyperliquid",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:56.212Z",
-      "ms": 17,
-      "bytes": 116117,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama holders revenue hyperliquid",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyHoldersRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:56.511Z",
-      "ms": 28,
-      "bytes": 102137,
+      "fetchedAt": "2026-12-07T08:39:32.872Z",
+      "ms": 24,
+      "bytes": 649527,
       "attempts": 1
     },
     {
@@ -645,9 +621,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:54.411Z",
-      "ms": 2161,
-      "bytes": 2771576,
+      "fetchedAt": "2026-12-07T08:39:31.198Z",
+      "ms": 1998,
+      "bytes": 2772761,
       "attempts": 1
     },
     {
@@ -657,9 +633,33 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:55.911Z",
-      "ms": 888,
-      "bytes": 119369,
+      "fetchedAt": "2026-12-07T08:39:33.172Z",
+      "ms": 80,
+      "bytes": 119537,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama revenue hyperliquid",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:33.473Z",
+      "ms": 26,
+      "bytes": 116282,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama holders revenue hyperliquid",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyHoldersRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:33.771Z",
+      "ms": 21,
+      "bytes": 102282,
       "attempts": 1
     },
     {
@@ -669,9 +669,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:56.817Z",
-      "ms": 258,
-      "bytes": 9305700,
+      "fetchedAt": "2026-12-07T08:39:34.072Z",
+      "ms": 130,
+      "bytes": 9314011,
       "attempts": 1
     },
     {
@@ -681,57 +681,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:57.240Z",
-      "ms": 21,
-      "bytes": 317769,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama protocol morpho",
-      "method": "GET",
-      "url": "https://api.llama.fi/protocol/morpho",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:58.011Z",
-      "ms": 182,
-      "bytes": 14762067,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama fees morpho",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/morpho?dataType=dailyFees",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:58.418Z",
-      "ms": 17,
-      "bytes": 490037,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama revenue pendle",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/pendle?dataType=dailyRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:57.412Z",
-      "ms": 1054,
-      "bytes": 317258,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama revenue morpho",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/morpho?dataType=dailyRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:44:58.719Z",
-      "ms": 30,
-      "bytes": 453754,
+      "fetchedAt": "2026-12-07T08:39:34.373Z",
+      "ms": 27,
+      "bytes": 318255,
       "attempts": 1
     },
     {
@@ -741,21 +693,33 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:57.712Z",
-      "ms": 1218,
-      "bytes": 303785,
+      "fetchedAt": "2026-12-07T08:39:34.972Z",
+      "ms": 25,
+      "bytes": 304256,
       "attempts": 1
     },
     {
-      "label": "DefiLlama fees ethena",
+      "label": "DefiLlama protocol morpho",
       "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/ethena?dataType=dailyFees",
+      "url": "https://api.llama.fi/protocol/morpho",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:59.618Z",
-      "ms": 17,
-      "bytes": 76600,
+      "fetchedAt": "2026-12-07T08:39:35.272Z",
+      "ms": 152,
+      "bytes": 14792534,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama revenue pendle",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/pendle?dataType=dailyRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:34.672Z",
+      "ms": 1081,
+      "bytes": 317812,
       "attempts": 1
     },
     {
@@ -765,9 +729,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:59.018Z",
-      "ms": 957,
-      "bytes": 453754,
+      "fetchedAt": "2026-12-07T08:39:36.172Z",
+      "ms": 29,
+      "bytes": 454660,
       "attempts": 1
     },
     {
@@ -777,9 +741,45 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:59.318Z",
-      "ms": 1364,
-      "bytes": 648918,
+      "fetchedAt": "2026-12-07T08:39:36.472Z",
+      "ms": 28,
+      "bytes": 650003,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama fees morpho",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/morpho?dataType=dailyFees",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:35.580Z",
+      "ms": 1107,
+      "bytes": 490869,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama revenue morpho",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/morpho?dataType=dailyRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:35.872Z",
+      "ms": 939,
+      "bytes": 454660,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama fees ethena",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/ethena?dataType=dailyFees",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:36.772Z",
+      "ms": 909,
+      "bytes": 76649,
       "attempts": 1
     },
     {
@@ -789,9 +789,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:00.686Z",
-      "ms": 49,
-      "bytes": 4681036,
+      "fetchedAt": "2026-12-07T08:39:37.681Z",
+      "ms": 88,
+      "bytes": 4684336,
       "attempts": 1
     },
     {
@@ -801,9 +801,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:44:59.918Z",
-      "ms": 911,
-      "bytes": 75644,
+      "fetchedAt": "2026-12-07T08:39:37.072Z",
+      "ms": 933,
+      "bytes": 75698,
       "attempts": 1
     },
     {
@@ -813,9 +813,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:00.219Z",
-      "ms": 738,
-      "bytes": 4625,
+      "fetchedAt": "2026-12-07T08:39:37.372Z",
+      "ms": 739,
+      "bytes": 4683,
       "attempts": 1
     },
     {
@@ -825,21 +825,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:00.986Z",
-      "ms": 21,
-      "bytes": 366052,
-      "attempts": 1
-    },
-    {
-      "label": "DefiLlama holders revenue compound-finance",
-      "method": "GET",
-      "url": "https://api.llama.fi/summary/fees/compound-finance?dataType=dailyHoldersRevenue",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:45:01.586Z",
-      "ms": 374,
-      "bytes": 327049,
+      "fetchedAt": "2026-12-07T08:39:37.981Z",
+      "ms": 572,
+      "bytes": 366434,
       "attempts": 1
     },
     {
@@ -849,9 +837,21 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:01.286Z",
-      "ms": 1090,
-      "bytes": 351270,
+      "fetchedAt": "2026-12-07T08:39:38.281Z",
+      "ms": 1120,
+      "bytes": 351617,
+      "attempts": 1
+    },
+    {
+      "label": "DefiLlama holders revenue compound-finance",
+      "method": "GET",
+      "url": "https://api.llama.fi/summary/fees/compound-finance?dataType=dailyHoldersRevenue",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:39:38.581Z",
+      "ms": 930,
+      "bytes": 327346,
       "attempts": 1
     },
     {
@@ -861,9 +861,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:02.402Z",
-      "ms": 1975,
-      "bytes": 32268,
+      "fetchedAt": "2026-12-07T08:39:39.535Z",
+      "ms": 263,
+      "bytes": 32223,
       "attempts": 1
     },
     {
@@ -873,8 +873,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:09.404Z",
-      "ms": 2733,
+      "fetchedAt": "2026-12-07T08:39:46.538Z",
+      "ms": 215,
       "bytes": 38275,
       "attempts": 1
     },
@@ -885,9 +885,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:16.402Z",
-      "ms": 227,
-      "bytes": 35923,
+      "fetchedAt": "2026-12-07T08:39:53.537Z",
+      "ms": 425,
+      "bytes": 35927,
       "attempts": 1
     },
     {
@@ -897,9 +897,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:23.404Z",
-      "ms": 141,
-      "bytes": 37974,
+      "fetchedAt": "2026-12-07T08:40:00.538Z",
+      "ms": 442,
+      "bytes": 37973,
       "attempts": 1
     },
     {
@@ -909,9 +909,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:45:30.405Z",
-      "ms": 218,
-      "bytes": 32430,
+      "fetchedAt": "2026-12-07T08:40:07.537Z",
+      "ms": 4709,
+      "bytes": 32458,
       "attempts": 1
     },
     {
@@ -921,10 +921,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:46:37.475Z",
-      "ms": 118,
+      "fetchedAt": "2026-12-07T08:40:14.537Z",
+      "ms": 833,
       "bytes": 38240,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "label": "CoinGecko coin centrifuge-2",
@@ -933,9 +933,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:46:44.479Z",
-      "ms": 245,
-      "bytes": 32095,
+      "fetchedAt": "2026-12-07T08:40:21.538Z",
+      "ms": 243,
+      "bytes": 32008,
       "attempts": 1
     },
     {
@@ -945,10 +945,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:46:51.477Z",
-      "ms": 150,
-      "bytes": 38211,
-      "attempts": 1
+      "fetchedAt": "2026-12-07T08:41:28.627Z",
+      "ms": 218,
+      "bytes": 38213,
+      "attempts": 2
     },
     {
       "label": "CoinGecko coin sky",
@@ -957,9 +957,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:46:58.478Z",
-      "ms": 209,
-      "bytes": 33605,
+      "fetchedAt": "2026-12-07T08:41:35.631Z",
+      "ms": 308,
+      "bytes": 33590,
       "attempts": 1
     },
     {
@@ -969,9 +969,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:47:05.478Z",
-      "ms": 363,
-      "bytes": 38503,
+      "fetchedAt": "2026-12-07T08:41:42.630Z",
+      "ms": 203,
+      "bytes": 38500,
       "attempts": 1
     },
     {
@@ -981,9 +981,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:47:12.479Z",
-      "ms": 246,
-      "bytes": 31806,
+      "fetchedAt": "2026-12-07T08:41:49.631Z",
+      "ms": 219,
+      "bytes": 31868,
       "attempts": 1
     },
     {
@@ -993,9 +993,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:47:19.477Z",
-      "ms": 80,
-      "bytes": 37728,
+      "fetchedAt": "2026-12-07T08:41:56.631Z",
+      "ms": 107,
+      "bytes": 37729,
       "attempts": 1
     },
     {
@@ -1005,10 +1005,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:48:26.511Z",
-      "ms": 240,
-      "bytes": 34863,
-      "attempts": 2
+      "fetchedAt": "2026-12-07T08:42:03.630Z",
+      "ms": 685,
+      "bytes": 34899,
+      "attempts": 1
     },
     {
       "label": "CoinGecko 1y market chart pendle",
@@ -1017,10 +1017,10 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:48:33.514Z",
-      "ms": 123,
-      "bytes": 37922,
-      "attempts": 1
+      "fetchedAt": "2026-12-07T08:43:10.724Z",
+      "ms": 148,
+      "bytes": 37924,
+      "attempts": 2
     },
     {
       "label": "CoinGecko coin morpho",
@@ -1029,9 +1029,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:48:40.515Z",
-      "ms": 194,
-      "bytes": 34361,
+      "fetchedAt": "2026-12-07T08:43:17.726Z",
+      "ms": 234,
+      "bytes": 34365,
       "attempts": 1
     },
     {
@@ -1041,8 +1041,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:48:47.513Z",
-      "ms": 129,
+      "fetchedAt": "2026-12-07T08:43:24.726Z",
+      "ms": 223,
       "bytes": 38010,
       "attempts": 1
     },
@@ -1053,9 +1053,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:48:54.513Z",
-      "ms": 195,
-      "bytes": 36837,
+      "fetchedAt": "2026-12-07T08:43:31.727Z",
+      "ms": 153,
+      "bytes": 37247,
       "attempts": 1
     },
     {
@@ -1065,9 +1065,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:49:01.514Z",
-      "ms": 78,
-      "bytes": 38283,
+      "fetchedAt": "2026-12-07T08:43:38.726Z",
+      "ms": 196,
+      "bytes": 38284,
       "attempts": 1
     },
     {
@@ -1077,9 +1077,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:08.556Z",
-      "ms": 3548,
-      "bytes": 35015,
+      "fetchedAt": "2026-12-07T08:44:45.814Z",
+      "ms": 323,
+      "bytes": 34872,
       "attempts": 2
     },
     {
@@ -1089,8 +1089,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:15.559Z",
-      "ms": 177,
+      "fetchedAt": "2026-12-07T08:44:52.817Z",
+      "ms": 207,
       "bytes": 38009,
       "attempts": 1
     },
@@ -1101,9 +1101,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:22.558Z",
-      "ms": 536,
-      "bytes": 10742,
+      "fetchedAt": "2026-12-07T08:44:59.818Z",
+      "ms": 251,
+      "bytes": 10749,
       "attempts": 1
     },
     {
@@ -1113,9 +1113,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:23.096Z",
-      "ms": 50,
-      "bytes": 2851,
+      "fetchedAt": "2026-12-07T08:45:00.070Z",
+      "ms": 157,
+      "bytes": 3563,
       "attempts": 1
     },
     {
@@ -1125,9 +1125,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:23.495Z",
-      "ms": 93,
-      "bytes": 5203,
+      "fetchedAt": "2026-12-07T08:45:00.469Z",
+      "ms": 174,
+      "bytes": 5137,
       "attempts": 1
     },
     {
@@ -1137,9 +1137,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:23.895Z",
-      "ms": 106,
-      "bytes": 24447,
+      "fetchedAt": "2026-12-07T08:45:00.871Z",
+      "ms": 88,
+      "bytes": 24105,
       "attempts": 1
     },
     {
@@ -1149,9 +1149,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:24.297Z",
-      "ms": 89,
-      "bytes": 12127,
+      "fetchedAt": "2026-12-07T08:45:01.269Z",
+      "ms": 79,
+      "bytes": 12481,
       "attempts": 1
     },
     {
@@ -1161,9 +1161,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:24.695Z",
-      "ms": 90,
-      "bytes": 42346,
+      "fetchedAt": "2026-12-07T08:45:01.670Z",
+      "ms": 129,
+      "bytes": 42327,
       "attempts": 1
     },
     {
@@ -1173,9 +1173,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:25.096Z",
-      "ms": 123,
-      "bytes": 21679,
+      "fetchedAt": "2026-12-07T08:45:02.070Z",
+      "ms": 107,
+      "bytes": 18437,
       "attempts": 1
     },
     {
@@ -1185,9 +1185,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:25.496Z",
-      "ms": 80,
-      "bytes": 2408,
+      "fetchedAt": "2026-12-07T08:45:02.471Z",
+      "ms": 72,
+      "bytes": 2483,
       "attempts": 1
     },
     {
@@ -1197,9 +1197,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:25.896Z",
-      "ms": 72,
-      "bytes": 15644,
+      "fetchedAt": "2026-12-07T08:45:02.869Z",
+      "ms": 90,
+      "bytes": 14820,
       "attempts": 1
     },
     {
@@ -1209,8 +1209,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:25.969Z",
-      "ms": 130,
+      "fetchedAt": "2026-12-07T08:45:02.960Z",
+      "ms": 84,
       "bytes": 11182,
       "attempts": 1
     },
@@ -1221,8 +1221,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:29.470Z",
-      "ms": 100,
+      "fetchedAt": "2026-12-07T08:45:06.461Z",
+      "ms": 60,
       "bytes": 10912,
       "attempts": 1
     },
@@ -1233,9 +1233,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:32.971Z",
-      "ms": 92,
-      "bytes": 2390,
+      "fetchedAt": "2026-12-07T08:45:09.963Z",
+      "ms": 56,
+      "bytes": 2501,
       "attempts": 1
     },
     {
@@ -1245,8 +1245,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:36.471Z",
-      "ms": 266,
+      "fetchedAt": "2026-12-07T08:45:13.462Z",
+      "ms": 184,
       "bytes": 25,
       "attempts": 1
     },
@@ -1257,9 +1257,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:39.972Z",
-      "ms": 372,
-      "bytes": 6048,
+      "fetchedAt": "2026-12-07T08:45:16.962Z",
+      "ms": 318,
+      "bytes": 6058,
       "attempts": 1
     },
     {
@@ -1269,9 +1269,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:40.345Z",
-      "ms": 96,
-      "bytes": 18105,
+      "fetchedAt": "2026-12-07T08:45:17.281Z",
+      "ms": 124,
+      "bytes": 16025,
       "attempts": 1
     },
     {
@@ -1281,8 +1281,8 @@
       "status": 429,
       "ok": false,
       "error": "HTTP 429: {\"status\":{\"error_code\":429,\"error_message\":\"You've exceeded the Rate Limit. Please visit https://www.coingecko.com/en/api/pricing to subscribe to our API plans",
-      "fetchedAt": "2026-12-06T20:50:50.471Z",
-      "ms": 10,
+      "fetchedAt": "2026-12-07T08:45:27.461Z",
+      "ms": 15,
       "bytes": 272,
       "attempts": 3
     },
@@ -1293,8 +1293,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:50.481Z",
-      "ms": 118,
+      "fetchedAt": "2026-12-07T08:45:27.476Z",
+      "ms": 104,
       "bytes": 697,
       "attempts": 1
     },
@@ -1305,9 +1305,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:50.882Z",
-      "ms": 50,
-      "bytes": 8770,
+      "fetchedAt": "2026-12-07T08:45:27.875Z",
+      "ms": 81,
+      "bytes": 11065,
       "attempts": 1
     },
     {
@@ -1317,9 +1317,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:50:51.280Z",
-      "ms": 93,
-      "bytes": 36687,
+      "fetchedAt": "2026-12-07T08:45:28.275Z",
+      "ms": 77,
+      "bytes": 35827,
       "attempts": 1
     },
     {
@@ -1329,8 +1329,8 @@
       "status": 429,
       "ok": false,
       "error": "HTTP 429: {\"status\":{\"error_code\":429,\"error_message\":\"You've exceeded the Rate Limit. Please visit https://www.coingecko.com/en/api/pricing to subscribe to our API plans",
-      "fetchedAt": "2026-12-06T20:51:00.972Z",
-      "ms": 14,
+      "fetchedAt": "2026-12-07T08:45:37.961Z",
+      "ms": 17,
       "bytes": 272,
       "attempts": 3
     },
@@ -1341,9 +1341,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:00.987Z",
-      "ms": 94,
-      "bytes": 26537,
+      "fetchedAt": "2026-12-07T08:45:37.978Z",
+      "ms": 99,
+      "bytes": 19217,
       "attempts": 1
     },
     {
@@ -1353,22 +1353,22 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:01.386Z",
-      "ms": 122,
-      "bytes": 1481,
+      "fetchedAt": "2026-12-07T08:45:38.379Z",
+      "ms": 472,
+      "bytes": 1441,
       "attempts": 1
     },
     {
       "label": "GeckoTerminal pools metis-andromeda",
       "method": "GET",
       "url": "https://api.geckoterminal.com/api/v2/networks/metis/tokens/0x58538e6a46e07434d7e7375bc268d3cb839c0133/pools?include=dex&page=1",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:51:04.471Z",
-      "ms": 356,
-      "bytes": 25,
-      "attempts": 1
+      "status": 429,
+      "ok": false,
+      "error": "HTTP 429: {\"status\":{\"error_code\":429,\"error_message\":\"You've exceeded the Rate Limit. Please visit https://www.coingecko.com/en/api/pricing to subscribe to our API plans",
+      "fetchedAt": "2026-12-07T08:45:48.460Z",
+      "ms": 15,
+      "bytes": 272,
+      "attempts": 3
     },
     {
       "label": "DexScreener pairs ethereum",
@@ -1377,22 +1377,23 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:04.828Z",
-      "ms": 15,
-      "bytes": 23422,
+      "fetchedAt": "2026-12-07T08:45:48.476Z",
+      "ms": 105,
+      "bytes": 18326,
       "attempts": 1
     },
     {
       "label": "GeckoTerminal pools near-protocol",
       "method": "GET",
       "url": "https://api.geckoterminal.com/api/v2/networks/near/tokens/c00e94cb662c3520282e6f5717214004a7f26888.factory.bridge.near/pools?include=dex&page=1",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:51:14.973Z",
-      "ms": 129,
-      "bytes": 25,
-      "attempts": 3
+      "status": 0,
+      "ok": false,
+      "error": "Skipped: api.geckoterminal.com kept answering HTTP 429 (rate limited) earlier in this run",
+      "fetchedAt": "2026-12-07T08:45:48.582Z",
+      "ms": 0,
+      "bytes": 0,
+      "attempts": 0,
+      "skipped": true
     },
     {
       "label": "DexScreener pairs base",
@@ -1401,9 +1402,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:15.102Z",
-      "ms": 170,
-      "bytes": 6776,
+      "fetchedAt": "2026-12-07T08:45:48.876Z",
+      "ms": 100,
+      "bytes": 5219,
       "attempts": 1
     },
     {
@@ -1413,9 +1414,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:15.273Z",
-      "ms": 247,
-      "bytes": 12581,
+      "fetchedAt": "2026-12-07T08:45:48.978Z",
+      "ms": 356,
+      "bytes": 12592,
       "attempts": 1
     },
     {
@@ -1425,9 +1426,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:16.775Z",
-      "ms": 126,
-      "bytes": 15824,
+      "fetchedAt": "2026-12-07T08:45:50.479Z",
+      "ms": 137,
+      "bytes": 15835,
       "attempts": 1
     },
     {
@@ -1437,8 +1438,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:16.903Z",
-      "ms": 658,
+      "fetchedAt": "2026-12-07T08:45:50.618Z",
+      "ms": 749,
       "bytes": 91421,
       "attempts": 1
     },
@@ -1449,21 +1450,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:16.904Z",
-      "ms": 734,
+      "fetchedAt": "2026-12-07T08:45:50.619Z",
+      "ms": 838,
       "bytes": 144348,
-      "attempts": 1
-    },
-    {
-      "label": "Feed: Hyperliquid blog",
-      "method": "GET",
-      "url": "https://hyperliquid.medium.com/feed",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:51:17.643Z",
-      "ms": 172,
-      "bytes": 52234,
       "attempts": 1
     },
     {
@@ -1473,45 +1462,21 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:16.905Z",
-      "ms": 962,
+      "fetchedAt": "2026-12-07T08:45:50.620Z",
+      "ms": 1054,
       "bytes": 122474,
       "attempts": 1
     },
     {
-      "label": "Feed: CoinDesk",
+      "label": "Feed: Hyperliquid blog",
       "method": "GET",
-      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "url": "https://hyperliquid.medium.com/feed",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:17.872Z",
-      "ms": 61,
-      "bytes": 29627,
-      "attempts": 1
-    },
-    {
-      "label": "Feed: The Block",
-      "method": "GET",
-      "url": "https://www.theblock.co/rss.xml",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:51:17.935Z",
-      "ms": 35,
-      "bytes": 34836,
-      "attempts": 1
-    },
-    {
-      "label": "Feed: Decrypt",
-      "method": "GET",
-      "url": "https://decrypt.co/feed",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:51:17.971Z",
-      "ms": 39,
-      "bytes": 42331,
+      "fetchedAt": "2026-12-07T08:45:51.461Z",
+      "ms": 327,
+      "bytes": 52234,
       "attempts": 1
     },
     {
@@ -1521,9 +1486,57 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:17.817Z",
-      "ms": 227,
+      "fetchedAt": "2026-12-07T08:45:51.678Z",
+      "ms": 221,
       "bytes": 99962,
+      "attempts": 1
+    },
+    {
+      "label": "Feed: CoinDesk",
+      "method": "GET",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:45:51.791Z",
+      "ms": 181,
+      "bytes": 29529,
+      "attempts": 1
+    },
+    {
+      "label": "Feed: The Block",
+      "method": "GET",
+      "url": "https://www.theblock.co/rss.xml",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:45:51.902Z",
+      "ms": 89,
+      "bytes": 33746,
+      "attempts": 1
+    },
+    {
+      "label": "Feed: Aave governance forum",
+      "method": "GET",
+      "url": "https://governance.aave.com/latest.rss",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:45:50.619Z",
+      "ms": 1428,
+      "bytes": 374714,
+      "attempts": 1
+    },
+    {
+      "label": "Feed: Decrypt",
+      "method": "GET",
+      "url": "https://decrypt.co/feed",
+      "status": 200,
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-07T08:45:51.974Z",
+      "ms": 88,
+      "bytes": 42331,
       "attempts": 1
     },
     {
@@ -1533,9 +1546,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:18.011Z",
-      "ms": 39,
-      "bytes": 52522,
+      "fetchedAt": "2026-12-07T08:45:51.993Z",
+      "ms": 99,
+      "bytes": 52601,
       "attempts": 1
     },
     {
@@ -1545,8 +1558,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:18.052Z",
-      "ms": 130,
+      "fetchedAt": "2026-12-07T08:45:52.063Z",
+      "ms": 164,
       "bytes": 271946,
       "attempts": 1
     },
@@ -1557,9 +1570,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:18.188Z",
-      "ms": 102,
-      "bytes": 140753,
+      "fetchedAt": "2026-12-07T08:45:52.094Z",
+      "ms": 189,
+      "bytes": 140486,
       "attempts": 1
     },
     {
@@ -1569,21 +1582,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:18.047Z",
-      "ms": 294,
+      "fetchedAt": "2026-12-07T08:45:52.056Z",
+      "ms": 358,
       "bytes": 56158,
-      "attempts": 1
-    },
-    {
-      "label": "Feed: Aave governance forum",
-      "method": "GET",
-      "url": "https://governance.aave.com/latest.rss",
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-06T20:51:16.904Z",
-      "ms": 1504,
-      "bytes": 374714,
       "attempts": 1
     },
     {
@@ -1593,8 +1594,8 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:17.566Z",
-      "ms": 2250,
+      "fetchedAt": "2026-12-07T08:45:51.372Z",
+      "ms": 1923,
       "bytes": 476013,
       "attempts": 1
     },
@@ -1605,9 +1606,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:20.085Z",
-      "ms": 91,
-      "bytes": 233856,
+      "fetchedAt": "2026-12-07T08:45:53.631Z",
+      "ms": 163,
+      "bytes": 233925,
       "attempts": 1
     },
     {
@@ -1617,9 +1618,9 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:27.088Z",
-      "ms": 343,
-      "bytes": 232839,
+      "fetchedAt": "2026-12-07T08:46:00.632Z",
+      "ms": 765,
+      "bytes": 232712,
       "attempts": 1
     },
     {
@@ -1629,129 +1630,129 @@
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:27.437Z",
-      "ms": 395,
-      "bytes": 2430080,
+      "fetchedAt": "2026-12-07T08:46:01.401Z",
+      "ms": 363,
+      "bytes": 2284595,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history syrup",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:syrup?start=1638910287&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:syrup?start=1638953161&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:27.860Z",
-      "ms": 1149,
-      "bytes": 5265,
+      "fetchedAt": "2026-12-07T08:46:01.791Z",
+      "ms": 559,
+      "bytes": 5238,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history aave",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:aave?start=1638910289&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:aave?start=1638953162&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:29.013Z",
-      "ms": 968,
-      "bytes": 12234,
+      "fetchedAt": "2026-12-07T08:46:02.353Z",
+      "ms": 1569,
+      "bytes": 12015,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history ondo-finance",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:ondo-finance?start=1638910289&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:ondo-finance?start=1638953163&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:29.984Z",
-      "ms": 753,
-      "bytes": 7194,
+      "fetchedAt": "2026-12-07T08:46:03.924Z",
+      "ms": 1287,
+      "bytes": 7178,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history centrifuge-2",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:centrifuge-2?start=1638910290&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:centrifuge-2?start=1638953165&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:30.738Z",
-      "ms": 530,
-      "bytes": 4139,
+      "fetchedAt": "2026-12-07T08:46:05.212Z",
+      "ms": 521,
+      "bytes": 4132,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history sky",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:sky?start=1638910291&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:sky?start=1638953165&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:31.269Z",
-      "ms": 530,
-      "bytes": 5594,
+      "fetchedAt": "2026-12-07T08:46:05.734Z",
+      "ms": 1027,
+      "bytes": 5603,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history hyperliquid",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:hyperliquid?start=1638910291&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:hyperliquid?start=1638953166&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:31.800Z",
-      "ms": 763,
-      "bytes": 5127,
+      "fetchedAt": "2026-12-07T08:46:06.762Z",
+      "ms": 1203,
+      "bytes": 5112,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history pendle",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:pendle?start=1638910292&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:pendle?start=1638953167&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:32.564Z",
-      "ms": 1370,
-      "bytes": 12248,
+      "fetchedAt": "2026-12-07T08:46:07.965Z",
+      "ms": 1307,
+      "bytes": 12254,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history morpho",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:morpho?start=1638910293&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:morpho?start=1638953169&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:33.936Z",
-      "ms": 555,
-      "bytes": 5024,
+      "fetchedAt": "2026-12-07T08:46:09.273Z",
+      "ms": 544,
+      "bytes": 5063,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history ethena",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:ethena?start=1638910294&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:ethena?start=1638953169&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:34.492Z",
-      "ms": 783,
-      "bytes": 6844,
+      "fetchedAt": "2026-12-07T08:46:09.818Z",
+      "ms": 1308,
+      "bytes": 6837,
       "attempts": 1
     },
     {
       "label": "DefiLlama weekly price history compound-governance-token",
       "method": "GET",
-      "url": "https://coins.llama.fi/chart/coingecko:compound-governance-token?start=1638910295&span=262&period=1w",
+      "url": "https://coins.llama.fi/chart/coingecko:compound-governance-token?start=1638953171&span=262&period=1w",
       "status": 200,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T20:51:35.277Z",
-      "ms": 774,
-      "bytes": 11950,
+      "fetchedAt": "2026-12-07T08:46:11.129Z",
+      "ms": 769,
+      "bytes": 12075,
       "attempts": 1
     }
   ]
