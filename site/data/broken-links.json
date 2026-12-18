@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-17T22:31:28.184Z",
+ "checkedAt": "2026-12-18T05:52:48.936Z",
  "links": [
   {
    "url": "https://defillama.com/yields/pool/51d2f8d4-1fb5-4f6b-938b-e9cd17ca1ceb",
@@ -19,30 +19,6 @@
   },
   {
    "url": "https://github.com/DefiLlama/emissions-adapters",
-   "status": 404
-  },
-  {
-   "url": "https://yields.llama.fi/chart/21e1ac8a-b3aa-4576-9506-0b40137721a0",
-   "status": 404
-  },
-  {
-   "url": "https://yields.llama.fi/chart/7e382157-b1bc-406d-b17b-facba43b716e",
-   "status": 404
-  },
-  {
-   "url": "https://yields.llama.fi/chart/aa70268e-4b52-42bf-a116-608b370f9501",
-   "status": 404
-  },
-  {
-   "url": "https://yields.llama.fi/chart/b1986007-81f3-4150-9565-94d5a4066ce4",
-   "status": 404
-  },
-  {
-   "url": "https://yields.llama.fi/chart/e880e828-ca59-4ec6-8d4f-27182a4dc23d",
-   "status": 404
-  },
-  {
-   "url": "https://yields.llama.fi/chart/f981a304-bb6c-45b8-b0c5-fd2f515ad23a",
    "status": 404
   }
  ]
